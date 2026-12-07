@@ -1,72 +1,137 @@
+const guides = [
+  {
+    "id": "fixar",
+    "cat": "Organization",
+    "title": "Pin your most-used chats",
+    "desc": "Keep the people you message most at the top of your chat list.",
+    "art": "Pinned chats",
+    "steps": [
+      "Open the Chats tab. On Android, touch and hold the conversation. On iPhone, swipe right on the conversation.",
+      "Choose the pin icon on Android or tap Pin on iPhone.",
+      "Return to Chats and look for the pin beside the conversation. Repeat the gesture and choose Unpin to undo it."
+    ]
+  },
+  {
+    "id": "foto",
+    "cat": "Privacy",
+    "title": "Choose who sees your profile photo",
+    "desc": "Set the audience for the picture beside your name.",
+    "art": "Profile photo",
+    "steps": [
+      "Open WhatsApp settings. On Android, open the three-dot menu first.",
+      "Select Privacy, then Profile photo.",
+      "Choose your audience. To hide the photo from specific contacts, choose My contacts except… and select their names."
+    ]
+  },
+  {
+    "id": "formato",
+    "cat": "Everyday tips",
+    "title": "Make a message easier to scan",
+    "desc": "Use bold and italic text to draw attention to a date or a detail.",
+    "art": "See you tomorrow!",
+    "steps": [
+      "Place an asterisk on each side of a word to make it bold. For example, type *Friday*.",
+      "Place an underscore on each side of a phrase for italics. Try _after lunch_.",
+      "Test the formatting in a chat with yourself. Send “Meet on *Friday* _after lunch_” and check the result."
+    ]
+  },
+  {
+    "id": "favoritos",
+    "cat": "Organization",
+    "title": "Star a message for later",
+    "desc": "Find an address or a useful reply without scrolling through a whole chat.",
+    "art": "Starred messages",
+    "steps": [
+      "Open the conversation and touch and hold the message you want to keep.",
+      "Tap the star icon or choose Star from the menu.",
+      "Open your list of starred messages from settings on iPhone or the main menu on Android. Tap an entry to return to its conversation."
+    ]
+  },
+  {
+    "id": "grupos",
+    "cat": "Privacy",
+    "title": "Choose who can add you to groups",
+    "desc": "Review who can add you directly to a group conversation.",
+    "art": "Group settings",
+    "steps": [
+      "Open Settings, then Privacy, then Groups.",
+      "Choose My contacts to limit direct group additions to people in your address book.",
+      "To exclude individual contacts, choose My contacts except… and select their names. Someone who cannot add you directly can still send an invitation for you to review."
+    ]
+  },
+  {
+    "id": "resposta",
+    "cat": "Everyday tips",
+    "title": "Reply to a specific message",
+    "desc": "Make it clear which question you are answering in a busy group.",
+    "art": "Sounds good!",
+    "steps": [
+      "Find the message you want to answer and swipe it to the right.",
+      "Check that the quoted message appears above the text field. Type your reply.",
+      "Send the reply. Readers can tap the quotation to jump back to the original message."
+    ]
+  }
+];
+const categories = {'Organization':'org','Privacy':'priv','Everyday tips':'dia'};
 const icons = {
   bookmark: '<path d="M6 4h12v17l-6-4-6 4z"/>',
   search: '<circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/>',
   lock: '<rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/>'
 };
-const icon = name => '<svg viewBox="0 0 24 24" aria-hidden="true">' + icons[name] + '</svg>';
-document.querySelectorAll('[data-icon]').forEach(el => el.innerHTML = icon(el.dataset.icon));
-const guides = [
-  {id:'fixar', cat:'Organização', title:'Como fixar conversas', desc:'Deixe as conversas mais importantes no topo da lista.', art:'Conversas fixadas', steps:['Na lista de conversas do Android, toque e segure a conversa que deseja destacar. No iPhone, deslize a conversa para a direita.','No Android, toque no ícone de alfinete. No iPhone, toque em Fixar.','Volte à lista e confira a conversa no topo. Para desfazer, repita o gesto e escolha a opção de desafixar.']},
-  {id:'foto', cat:'Privacidade', title:'Quem pode ver sua foto?', desc:'Escolha com quem compartilhar a sua foto de perfil.', art:'Foto do perfil', steps:['Abra as configurações do WhatsApp. No Android, elas ficam no menu de três pontos.','Entre em Privacidade e toque em Foto do perfil.','Escolha o público desejado. Para ocultar a foto de contatos específicos, selecione Meus contatos, exceto… e marque os nomes.']},
-  {id:'formato', cat:'Dia a dia', title:'Dê destaque às mensagens', desc:'Use negrito e itálico para facilitar a leitura no chat.', art:'Oi, pessoal!', steps:['Para escrever em negrito, coloque um asterisco de cada lado do trecho. Digite *amanhã* para destacar a palavra amanhã.','Para usar itálico, envolva o trecho com sublinhados, como em _por favor_. Deixe os sinais encostados nas palavras.','Experimente em uma conversa com você mesmo. Escreva “Reunião *amanhã* às _nove_” e envie para conferir.']},
-  {id:'favoritos', cat:'Organização', title:'Guarde mensagens importantes', desc:'Encontre endereços e recados sem procurar pela conversa inteira.', art:'Mensagens favoritas', steps:['Abra uma conversa e mantenha pressionada a mensagem que quer guardar.','Escolha a estrela ou a opção Favoritar no menu da mensagem.','Para rever as mensagens, abra Mensagens favoritas no menu principal do Android ou nas configurações do iPhone. Toque em uma delas para voltar ao contexto.']},
-  {id:'grupos', cat:'Privacidade', title:'Escolha quem te adiciona a grupos', desc:'Revise as permissões de grupos da sua conta.', art:'Grupos', steps:['Nas configurações do WhatsApp, abra Privacidade e selecione Grupos.','Escolha Meus contatos para restringir quem pode adicionar você diretamente.','Se quiser ajustar a lista, use Meus contatos, exceto… e marque as pessoas desejadas. Elas ainda poderão enviar um convite para você avaliar.']},
-  {id:'resposta', cat:'Dia a dia', title:'Responda à mensagem certa', desc:'Mostre a qual pergunta você está respondendo em um grupo.', art:'Combinado!', steps:['Localize a pergunta na conversa e deslize a mensagem para a direita.','Confira se a pergunta aparece acima do campo de texto. Escreva sua resposta.','Envie. Quem estiver lendo poderá tocar na citação para encontrar a mensagem original.']}
-];
-const categories = {'Organização':'org','Privacidade':'priv','Dia a dia':'dia'};
+const icon = name => '<svg viewBox="0 0 24 24" aria-hidden="true">'+icons[name]+'</svg>';
 const $ = selector => document.querySelector(selector);
+const storageKey = 'papo-favoritos';
 let favorites = new Set();
 try {
-  const stored = JSON.parse(localStorage.getItem('papo-favoritos') || '[]');
+  const stored = JSON.parse(localStorage.getItem(storageKey) || '[]');
   if (Array.isArray(stored)) favorites = new Set(stored);
 } catch {}
-let selected = 'Todos';
-let savedOnly = false;
-const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+let selected = 'All';
 function artwork(g) {
-  if (g.cat === 'Privacidade') return icon('lock') + '<strong>' + g.art + '</strong>';
-  if (g.cat === 'Dia a dia') return '<strong>' + g.art + '</strong><small>09:41 ✓✓</small>';
-  return '<strong>✦　' + g.art + '</strong><span>Família</span><span>Trabalho</span>';
+  if (g.cat === 'Privacy') return icon('lock') + '<strong>' + g.art + '</strong>';
+  if (g.cat === 'Everyday tips') return '<strong>' + g.art + '</strong><small>09:41 ✓✓</small>';
+  return '<strong>✦　' + g.art + '</strong><span>Family</span><span>Work</span>';
 }
 function render() {
-  $('#heading').textContent = savedOnly ? 'Meus guias salvos' : 'Explore os guias';
-  $('#saved').classList.toggle('active', savedOnly);
-  $('#saved').setAttribute('aria-pressed',savedOnly);
-  const query = normalize($('#search').value.trim());
-  const visible = guides.filter(g => (!savedOnly || favorites.has(g.id)) && (selected === 'Todos' || g.cat === selected) && normalize([g.title,g.cat,g.desc,...g.steps].join(' ')).includes(query));
-  $('.filters').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed',b.textContent === selected));
+  const savedOnly = location.hash === '#saved';
+  $('#heading').textContent = savedOnly ? 'Saved guides' : 'Explore the guides';
+  const query = $('#search').value.toLowerCase().trim();
+  const visible = guides.filter(g => (!savedOnly || favorites.has(g.id)) && (selected === 'All' || g.cat === selected) && [g.title,g.cat,g.desc,...g.steps].join(' ').toLowerCase().includes(query));
+  for (const b of $('.filters').children) b.setAttribute('aria-pressed',b.textContent === selected);
   $('#cards').innerHTML = visible.map(g => {
     const saved = favorites.has(g.id);
-    return `<article class="card"><div class="art ${categories[g.cat]}"><div class="mini" aria-hidden="true">${artwork(g)}</div><button class="save" data-save="${g.id}" aria-pressed="${saved}" aria-label="${saved?'Remover dos salvos':'Salvar guia'} — ${g.title}">${icon('bookmark')}</button></div><div class="body"><div class="cardmeta"><span class="category">${g.cat.toUpperCase()}</span> ·　1 min</div><h3>${g.title}</h3><p>${g.desc}</p><button class="read" data-read="${g.id}" aria-label="Ler guia — ${g.title}">Ler guia <span aria-hidden="true">→</span></button></div></article>`;
+    return `<article class="card">
+      <div class="art ${categories[g.cat]}"><div class="mini" aria-hidden="true">${artwork(g)}</div>
+      <button class="save" data-save="${g.id}" aria-pressed="${saved}" aria-label="Bookmark: ${g.title}">${icon('bookmark')}</button></div>
+      <div class="body"><div class="cardmeta"><span class="category">${g.cat.toUpperCase()}</span> · 1 min</div>
+      <h3>${g.title}</h3><p>${g.desc}</p><button class="read" data-read="${g.id}" aria-label="Read guide: ${g.title}">Read guide →</button></div></article>`;
   }).join('');
-  $('#empty').hidden = visible.length > 0;
-  $('#empty').textContent = savedOnly && !favorites.size ? 'Você ainda não salvou guias. Toque no marcador de um guia para guardá-lo aqui.' : 'Nenhum guia encontrado. Tente outro assunto ou categoria.';
+  $('#empty').hidden = visible.length !== 0;
+  $('#empty').textContent = savedOnly && !favorites.size ? 'Your reading list is empty. Bookmark a guide to find it here.' : 'No matching guides. Try a different search or category.';
 }
-['Todos', ...Object.keys(categories)].forEach(label => {
-  const button = document.createElement('button');
-  button.textContent = label;
-  button.onclick = () => { selected = label; render(); };
-  $('.filters').append(button);
-});
-function view(saved) {
-  savedOnly = saved;
-  selected = 'Todos';
+function syncView() {
+  selected = 'All';
   $('#search').value = '';
   render();
-  $('#guias').scrollIntoView();
+  if (location.hash === '#saved') $('#guides').scrollIntoView();
 }
-$('#saved').onclick = () => view(true);
-document.querySelectorAll('a[href="#guias"]').forEach(a => a.onclick = () => view(false));
+for (const label of ['All', ...Object.keys(categories)]) {
+  const button = document.createElement('button');
+  button.textContent = label;
+  button.onclick = () => {selected = label; render();};
+  $('.filters').append(button);
+}
+$('[data-icon="search"]').innerHTML = icon('search');
 $('#search').oninput = render;
-$('#cards').onclick = e => {
-  const button = e.target.closest('button');
+$('#cards').onclick = event => {
+  const button = event.target.closest('button');
   if (!button) return;
   const id = button.dataset.save;
   if (id) {
     if (favorites.has(id)) favorites.delete(id); else favorites.add(id);
-    try { localStorage.setItem('papo-favoritos',JSON.stringify([...favorites])); } catch {}
+    try {localStorage.setItem(storageKey,JSON.stringify([...favorites]));} catch {}
     render();
-    (document.querySelector('[data-save="'+id+'"]') || $('#saved')).focus({preventScroll:true});
+    (document.querySelector('[data-save="'+id+'"]') || $('.saved-link')).focus({preventScroll:true});
     return;
   }
   const guide = guides.find(g => g.id === button.dataset.read);
@@ -75,8 +140,9 @@ $('#cards').onclick = e => {
   $('dialog').showModal();
 };
 $('.close').onclick = () => $('dialog').close();
-$('dialog').onclick = e => {
-  const box = e.currentTarget.getBoundingClientRect();
-  if (e.target === e.currentTarget && (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom)) e.currentTarget.close();
+$('dialog').onclick = event => {
+  const box = event.currentTarget.getBoundingClientRect();
+  if (event.target === event.currentTarget && (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom)) event.currentTarget.close();
 };
-render();
+window.addEventListener('hashchange',syncView);
+syncView();
