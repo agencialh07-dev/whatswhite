@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact & corrections | ZapSprout</title><meta name="description" content="Use our public issue tracker to suggest a guide, report a site problem or flag an instruction that needs updating.">
+  <title>Contact & corrections | ZapSprout</title><meta name="description" content="Draft a question, a guide suggestion or a correction using the ZapSprout contact form.">
   <meta name="theme-color" content="#10382e"><link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,7 +11,18 @@
   <a class="brand" href="index.html" aria-label="ZapSprout home"><i class="brandmark" aria-hidden="true">••</i>ZapSprout<span>.</span></a>
   <nav aria-label="Main navigation"><a href="index.html#guides">Guides</a><a href="faq.html">FAQ</a><a href="about.html">About</a><a class="saved-link" href="index.html#saved">Saved guides</a></nav>
 </div></header>
-<main id="main" class="reading wrap"><a class="back" href="index.html">← Home</a><h1>Contact & corrections</h1><p class="lede">Use our public issue tracker to suggest a guide, report a site problem or flag an instruction that needs updating.</p><h2>Report a site issue</h2><p>Give your report a short title. Include the page or guide name, the step you tried and what happened. Device type and app version help us reproduce a problem.</p><p>Reports on GitHub are public. Leave out phone numbers, private conversations and verification codes. A GitHub account is required to post.</p><a class="cta" href="https://github.com/agencialh07-dev/whatswhite/issues/new">Open a GitHub issue ↗</a><h2>Need help with your account?</h2><p>For login problems, account recovery or questions about WhatsApp services, visit the <a href="https://faq.whatsapp.com/">official Help Center</a>.</p></main>
+<main id="main" class="reading wrap"><a class="back" href="index.html">← Home</a><h1>Contact & corrections</h1><p class="lede">Have a question about a guide or an idea for a new one? Draft your message below.</p>
+<form class="contact-form">
+  <label>Your name (optional)<input type="text" autocomplete="given-name"></label>
+  <label>Reply email<input type="email" required autocomplete="email" placeholder="you@example.com"></label>
+  <label>What is your message about?
+    <select required><option value="">Choose a topic</option><option>Question about a guide</option><option>Suggest a guide</option><option>Report a correction</option><option>Something else</option></select>
+  </label>
+  <label>Your message<textarea rows="5" required placeholder="For a correction, include the guide title and the step you tried."></textarea></label>
+  <p id="demo-note">Demo form. Your message stays on this page and will not be emailed.</p>
+  <button class="cta" type="button" aria-describedby="demo-note" onclick="if (this.form.reportValidity()) document.getElementById('preview-status').textContent = 'Your draft is complete. No email was sent.'">Check email draft</button>
+  <p id="preview-status" role="status"></p>
+</form><h2>Need help with your account?</h2><p>For login problems, account recovery or questions about WhatsApp services, visit the <a href="https://faq.whatsapp.com/">official Help Center</a>.</p></main>
 <footer class="site-footer"><div class="wrap footer-grid">
   <section><a class="brand" href="index.html">ZapSprout<span>.</span></a><p>Practical, independent guides to everyday WhatsApp features.</p></section>
   <nav aria-label="Explore"><strong>Explore</strong><a href="index.html#guides">Browse guides</a><a href="index.html#saved">Saved guides</a><a href="faq.html">Frequently asked questions</a></nav>
